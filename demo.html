@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animated Progress Bars</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      background-color: #f4f4f4;
+      margin: 0;
+    }
+
+    .progress-container {
+      width: 80%;
+      max-width: 600px;
+      margin-bottom: 20px;
+    }
+
+    .progress-bar-wrapper {
+      position: relative;
+      height: 30px;
+      margin-bottom: 10px;
+      border-radius: 20px;
+      background-color: #000; /* Black background */
+      overflow: hidden;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 0;
+      border-radius: 20px;
+      background-color: cyan; /* Cyan progress color */
+      transition: width 1s ease-in-out;
+    }
+
+    /* Animation for each progress bar */
+    .progress-bar-1 {
+      animation: progress 3s forwards;
+      width: 90%; /* HTML progress percentage */
+    }
+
+    .progress-bar-2 {
+      animation: progress 3s forwards;
+      width: 80%; /* CSS progress percentage */
+    }
+
+    .progress-bar-3 {
+      animation: progress 3s forwards;
+      width: 75%; /* JavaScript progress percentage */
+    }
+
+    .progress-bar-4 {
+      animation: progress 3s forwards;
+      width: 65%; /* Python progress percentage */
+    }
+
+    .progress-bar-5 {
+      animation: progress 3s forwards;
+      width: 55%; /* React progress percentage */
+    }
+
+    @keyframes progress {
+      to {
+        width: var(--final-width);
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="progress-container">
+    <div class="progress-bar-wrapper">
+      <div class="progress-bar progress-bar-1" style="--final-width: 90%;"></div>
+    </div>
+    <div class="progress-bar-wrapper">
+      <div class="progress-bar progress-bar-2" style="--final-width: 80%;"></div>
+    </div>
+    <div class="progress-bar-wrapper">
+      <div class="progress-bar progress-bar-3" style="--final-width: 75%;"></div>
+    </div>
+    <div class="progress-bar-wrapper">
+      <div class="progress-bar progress-bar-4" style="--final-width: 65%;"></div>
+    </div>
+    <div class="progress-bar-wrapper">
+      <div class="progress-bar progress-bar-5" style="--final-width: 55%;"></div>
+    </div>
+  </div>
+
+</body>
+</html>

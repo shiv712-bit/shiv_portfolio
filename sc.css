@@ -1,0 +1,117 @@
+/* Reset margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Body styling */
+  body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #f4f4f4;
+    margin: 0;
+  }
+  
+  /* Container for the circles */
+  .progress-circle-container {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    max-width: 900px;
+    margin-bottom: 20px;
+  }
+  
+  /* Wrapper for each progress circle */
+  .progress-circle-wrapper {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  /* Text below the circle */
+  .progress-text {
+    position: absolute;
+    bottom: 10px;
+    font-size: 14px;
+    text-align: center;
+    color: #333;
+  }
+  
+  /* Circle background */
+  .background-circle {
+    fill: none;
+    stroke: #000; /* Black background */
+    stroke-width: 10;
+  }
+  
+  /* Base for the animated circles */
+  .progress-circle {
+    transform: rotate(-90deg); /* Start from top of circle */
+  }
+  
+  /* Animated progress circles */
+  .progress-circle-1, .progress-circle-2, .progress-circle-3, .progress-circle-4 {
+    fill: none;
+    stroke: cyan; /* Cyan progress color */
+    stroke-width: 10;
+    stroke-linecap: round;
+    stroke-dasharray: 440; /* Circumference of circle (2 * π * 70) */
+    stroke-dashoffset: 440;
+    animation: progress 3s ease-in-out forwards;
+  }
+  
+  /* Progress percentages */
+  .progress-circle-1 {
+    stroke-dashoffset: 440; /* Start at full circle */
+    animation: progress1 3s forwards;
+  }
+  
+  .progress-circle-2 {
+    stroke-dashoffset: 440;
+    animation: progress2 3s forwards;
+  }
+  
+  .progress-circle-3 {
+    stroke-dashoffset: 440;
+    animation: progress3 3s forwards;
+  }
+  
+  .progress-circle-4 {
+    stroke-dashoffset: 440;
+    animation: progress4 3s forwards;
+  }
+  
+  /* Keyframe animations for each circle */
+  @keyframes progress1 {
+    to {
+      stroke-dashoffset: 44; /* 90% of circumference */
+    }
+  }
+  
+  @keyframes progress2 {
+    to {
+      stroke-dashoffset: 88; /* 80% of circumference */
+    }
+  }
+  
+  @keyframes progress3 {
+    to {
+      stroke-dashoffset: 110; /* 75% of circumference */
+    }
+  }
+  
+  @keyframes progress4 {
+    to {
+      stroke-dashoffset: 154; /* 65% of circumference */
+    }
+  }
+  

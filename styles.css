@@ -1,0 +1,102 @@
+/* Reset margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Body styling */
+  body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #f4f4f4;
+    margin: 0;
+  }
+  
+  /* Container for all progress bars */
+  .progress-container {
+    width: 80%;
+    max-width: 600px;
+    margin-bottom: 20px;
+  }
+  
+  /* Wrapper for each progress bar */
+  .progress-bar-wrapper {
+    position: relative;
+    height: 30px;
+    margin-bottom: 10px;
+    border-radius: 20px;
+    background-color: #000; /* Black background */
+    overflow: hidden;
+  }
+  
+  /* Progress bar styles */
+  .progress-bar {
+    height: 100%;
+    width: 0; /* Initially set to 0% */
+    border-radius: 20px;
+    background-color: cyan; /* Cyan color for progress */
+    animation: progress 3s forwards; /* Apply animation */
+  }
+  
+  /* Individual progress bar animations */
+  .progress-bar-1 {
+    animation-duration: 3s;
+    animation-delay: 0s;
+  }
+  
+  .progress-bar-2 {
+    animation-duration: 3s;
+    animation-delay: 0.5s;
+  }
+  
+  .progress-bar-3 {
+    animation-duration: 3s;
+    animation-delay: 1s;
+  }
+  
+  .progress-bar-4 {
+    animation-duration: 3s;
+    animation-delay: 1.5s;
+  }
+  
+  .progress-bar-5 {
+    animation-duration: 3s;
+    animation-delay: 2s;
+  }
+  
+  /* Keyframes for progress animation */
+  @keyframes progress {
+    0% {
+      width: 0;
+    }
+    100% {
+      width: var(--progress-width);
+    }
+  }
+  
+  /* Set custom property for each progress bar */
+  .progress-bar-1 {
+    --progress-width: 90%;
+  }
+  
+  .progress-bar-2 {
+    --progress-width: 80%;
+  }
+  
+  .progress-bar-3 {
+    --progress-width: 75%;
+  }
+  
+  .progress-bar-4 {
+    --progress-width: 65%;
+  }
+  
+  .progress-bar-5 {
+    --progress-width: 55%;
+  }
+  
